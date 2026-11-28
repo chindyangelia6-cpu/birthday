@@ -1,0 +1,405 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>A Little Page For You</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+  <!-- NAVIGATION -->
+  <nav class="navbar">
+    <a href="#" class="logo">a page for you.</a>
+    <span class="nav-date">BIRTHDAY EDITION</span>
+  </nav>
+
+  <!-- OPENING -->
+  <section class="hero" id="home">
+    <div class="hero-content">
+      <p class="eyebrow">[ a little something for you ]</p>
+
+      <h1>
+        Happy Birthday,<br>
+        <span>my favorite human.</span>
+      </h1>
+
+      <p class="hero-description">
+        another year of you existing,
+        and somehow my world is a little better because of it.
+      </p>
+
+      <button class="button-dark" id="startButton">
+        begin the story <span>↗</span>
+      </button>
+    </div>
+
+    <div class="hero-bottom">
+      <span>create by chindy 💗</span>
+      <span>for muhammad feranes firmansyah♡₊˚</span>
+    </div>
+  </section>
+
+  <!-- LETTER / ENVELOPE -->
+  <section class="section letter-section" id="letter-section">
+    <div class="section-label">
+      <span>01 / A LETTER</span>
+      <span>OPEN WHEN READY</span>
+    </div>
+
+    <div class="letter-container">
+      <div class="envelope" id="envelope">
+        <div class="envelope-back"></div>
+        <div class="letter-paper">
+          <p class="letter-small">to someone special,</p>
+          <h2>for you.</h2>
+          <p>
+            i have something i want to say.
+            but first, take your time.
+          </p>
+        </div>
+        <div class="envelope-flap"></div>
+        <div class="envelope-front"></div>
+      </div>
+
+      <button class="button-outline" id="openLetter">
+        Open the letter
+      </button>
+
+      <div class="full-letter hidden" id="fullLetter">
+        <p class="eyebrow">A LETTER FOR YOUR BIRTHDAY</p>
+
+        <h2>Dear you,</h2>
+
+        <div id="typingText"></div>
+
+        <p class="signature">
+          always yours.
+        </p>
+      </div>
+    </div>
+  </section>
+
+  
+  <!-- MINI GAME -->
+  <section class="section game-section" id="game">
+    <div class="section-label">
+      <span>02 / FUN FACTS</span>
+      <span>JUST FOR YOU</span>
+    </div>
+
+    <div class="game-content">
+      <p class="eyebrow">A SMALL CHALLENGE</p>
+
+      <h2>5 fun facts<br>about frans.</h2>
+
+      <p>
+       there are 5 facts about Frans
+      </p>
+
+      <div class="game-board" id="gameBoard"></div>
+
+      <!-- MESSAGE REVEAL -->
+      <div class="game-note hidden" id="gameNote">
+        <span id="noteNumber"></span>
+        <p id="noteText"></p>
+      </div>
+
+      <p class="game-progress" id="gameProgress">
+        0 / 5 fun facts discovered
+      </p>
+
+      <div id="gameMessage" class="hidden">
+        <h3>And that's only five.</h3>
+
+        <p>
+          There are probably a thousand more
+          reasons I could write.
+        </p>
+
+        <button class="button-light" id="memoryButton">
+          Let's look at our memories ↗
+        </button>
+      </div>
+    </div>
+  </section>
+
+  
+<!-- MEMORIES -->
+<section class="section memories-section" id="memories">
+
+  <div class="section-label">
+    <span>03 / OUR MEMORIES</span>
+    <span>FRAGMENTS OF US</span>
+  </div>
+
+  <div class="memories-heading">
+    <h2>Some things<br>are worth keeping.</h2>
+
+    <p class="memories-intro">
+      a few moments that i wish i could keep forever.
+      not because they were perfect, but because they were ours.
+    </p>
+  </div>
+
+  <div class="memory-editorial">
+
+    <!-- DECORATIONS -->
+    <div class="scrapbook-decorations">
+        <span class="decor-heart heart-one">♥</span>
+        <span class="decor-heart heart-two">♡</span>
+        <span class="decor-star star-one">✦</span>
+        <span class="decor-star star-two">✧</span>
+        <span class="decor-cake">🎂</span>
+        <span class="decor-ribbon">🎀</span>
+        <span class="decor-sparkle">✨</span>
+    </div>
+
+    <!-- PHOTO 01 -->
+    <div class="memory memory-large">
+        <div class="memory-photo">
+            <img src="assets/photo1.jpeg" alt="Our memory one">
+            <span class="photo-index">01</span>
+        </div>
+        <div class="memory-caption">
+            <span>01 / SIDOARJO</span>
+            <p>a little moment that means more than it look</p>
+        </div>
+    </div>
+
+    <!-- PHOTO 02 -->
+    <div class="memory memory-small">
+        <div class="memory-photo">
+            <img src="assets/photo2.jpeg" alt="Our memory two">
+            <span class="photo-index">02</span>
+        </div>
+        <div class="memory-caption">
+            <span>02 / MOJOSARI</span>
+            <p>ordinary days become special with you</p>
+        </div>
+    </div>
+
+    <!-- PHOTO 03 -->
+    <div class="memory memory-small">
+        <div class="memory-photo">
+            <img src="assets/photo3.jpeg" alt="Our memory three">
+            <span class="photo-index">03</span>
+        </div>
+        <div class="memory-caption">
+            <span>03 / MOJOSARI</span>
+            <p>one of those moments i never want to forget</p>
+        </div>
+    </div>
+
+    <!-- PHOTO 04 -->
+    <div class="memory memory-large">
+        <div class="memory-photo">
+            <img src="assets/photo4.jpeg" alt="Our memory four">
+            <span class="photo-index">04</span>
+        </div>
+        <div class="memory-caption">
+            <span>04 / OUR STUDIO MOJOKERTO</span>
+            <p>and hopefully, many more moments like this</p>
+        </div>
+    </div>
+
+    <!-- PHOTO 05 -->
+    <div class="memory">
+        <div class="memory-photo">
+            <img src="assets/photo5.jpeg" alt="Our memory five">
+            <span class="photo-index">05</span>
+        </div>
+        <div class="memory-caption">
+            <span>05 / MOJOKERTO</span>
+            <p>another memory worth keeping</p>
+        </div>
+    </div>
+
+    <!-- PHOTO 06 -->
+    <div class="memory">
+        <div class="memory-photo">
+            <img src="assets/photo6.jpeg" alt="Our memory six">
+            <span class="photo-index">06</span>
+        </div>
+        <div class="memory-caption">
+            <span>06 / KOPI TIAM</span>
+            <p>somewhere along the way, you became my favorite</p>
+        </div>
+    </div>
+
+    <!-- PHOTO 07 -->
+    <div class="memory">
+        <div class="memory-photo">
+            <img src="assets/photo7.jpeg" alt="Our memory seven">
+            <span class="photo-index">07</span>
+        </div>
+        <div class="memory-caption">
+            <span>07 / PS SIDOARJO</span>
+            <p>little moments, big memories</p>
+        </div>
+    </div>
+
+    <!-- PHOTO 08 -->
+    <div class="memory">
+        <div class="memory-photo">
+            <img src="assets/photo8.jpeg" alt="Our memory eight">
+            <span class="photo-index">08</span>
+        </div>
+        <div class="memory-caption">
+            <span>08 / MY FAVORITE</span>
+            <p>my favorite place is wherever you are</p>
+        </div>
+    </div>
+
+    <!-- PHOTO 09 -->
+    <div class="memory">
+        <div class="memory-photo">
+            <img src="assets/photo9.jpeg" alt="Our memory nine">
+            <span class="photo-index">09</span>
+        </div>
+        <div class="memory-caption">
+            <span>09 / A MEMORY</span>
+            <p>moments i wish i could relive</p>
+        </div>
+    </div>
+
+    <!-- PHOTO 10 -->
+    <div class="memory">
+        <div class="memory-photo">
+            <img src="assets/photo10.jpeg" alt="Our memory ten">
+            <span class="photo-index">10</span>
+        </div>
+        <div class="memory-caption">
+            <span>10 / LAST, IN SIDOARJO</span>
+            <p>and hopefully, many more moments like this</p>
+        </div>
+    </div>
+
+</div>
+
+  <div class="memories-end">
+    <div class="birthday-decorations">
+        <span>🎂</span>
+        <span>💕</span>
+        <span>✨</span>
+        <span>🎀</span>
+        <span>♡</span>
+        <span>🧁</span>
+    </div>
+
+    <p>More memories to come.</p>
+</div>
+
+</section>
+
+
+  <!-- TIMELINE -->
+  <section class="section timeline-section" id="timeline">
+    <div class="section-label">
+      <span>04 / OUR LITTLE STORY</span>
+      <span>TIME GOES ON</span>
+    </div>
+
+    <h2>And then,<br>there was us.</h2>
+
+<div class="timeline">
+
+  <div class="timeline-item">
+    <span class="timeline-number">01</span>
+    <div>
+      <p class="timeline-date">THE BEGINNING</p>
+      <h3>when we first met.</h3>
+      <p>
+        pertama kali ketemu itu di telegram, sekitar 2 tahun yang lalu wkwkw. 
+        disitu awalnya kita sama" nyari temen buat mabar lewat leo match yang ada di telegram.
+        eh gaa nyangka sekarang kita udah punya hubungan kurang lebih 2 tahun.
+      </p>
+    </div>
+  </div>
+
+  <div class="timeline-item">
+    <span class="timeline-number">02</span>
+    <div>
+      <p class="timeline-date">A LITTLE CLOSER</p>
+      <h3>you became my favorite.</h3>
+      <p>
+        hari demi hari kita jadi lebih dekat, dari awalnya cuma temen mabar,
+        sekarang kita udah jadi pasangan yang saling sayang satu sama lain.
+        yang awalnya aku udaa ga percaya sama cowo, dia ngeyakinin aku bgt kalo ga semua kelakuan cowo itu sama.
+        terimakasih banyak karna kamu, aku bebas dari cowo yang perokok aktif bangettt.
+      </p>
+    </div>
+  </div>
+
+  <div class="timeline-item">
+    <span class="timeline-number">03</span>
+    <div>
+      <p class="timeline-date">TODAY</p>
+      <h3>still, it's you.</h3>
+      <p>
+        dan tepat hari ini adalah hari tentang kamu. tentang seseorang yang bertambah usia
+        ,yang masih punya banyak hal untuk di perjuangkan, banyak mimpi yang dikejar, dan banyak cerita yang mungkin belum selesai kamu tulis.
+        aku harap kamu selalu bahagia, selalu sehat, selalu di kelilingi orang" yang baik sama kamu
+        dan selalu disayang sama orang" yang sayang sama kamu. aku harap kamu selalu bisa jadi diri sendiri, dan selalu bisa jadi versi terbaik dari dirimu sendiri.
+        jangan lupa kalo aku selalu ada buat kamu, selalu dukung kamu, dan selalu sayang sama kamu.
+      </p>
+    </div>
+  </div>
+
+</div>
+
+  <!-- FINAL SURPRISE -->
+  <section class="section final-section" id="final">
+    <div class="section-label">
+      <span>05 / ONE LAST THING</span>
+      <span>THE END, BUT NOT REALLY</span>
+    </div>
+
+    <div class="final-content">
+      <p class="eyebrow">THERE'S MORE</p>
+
+      <h2>One last<br>little surprise.</h2>
+
+      <button class="button-dark" id="surpriseButton">
+        Reveal it <span>↗</span>
+      </button>
+
+      <div class="final-message hidden" id="finalMessage">
+        <p>
+          kalau aku bisa memberikan satu hal untukmu hari ini,
+    aku ingin kamu bisa melihat dirimu sendiri
+    dari sudut pandangku.
+        </p>
+
+        <h3>
+          mungkin kamu akan mengerti,
+    betapa istimewanya kamu bagiku.
+        </h3>
+
+        <p>
+          happy birthday sayangg. semoga aku masih ada
+    di banyak ulang tahun kamu berikutnya. ♡ ♡
+        </p>
+      </div>
+    </div>
+  </section>
+
+<audio id="bgMusic" loop>
+  <source src="assets/music.mp3/song.mp3" type="audio/mpeg">
+</audio>
+
+<button class="music-button" id="musicToggle">
+  MUSIC OFF
+</button>
+
+  <!-- FOOTER -->
+  <footer>
+    <p>MADE WITH LOVE.</p>
+    <p>FOR YOU, ALWAYS.</p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
